@@ -1,0 +1,17 @@
+# Configuracion JDBC
+db.host=localhost
+db.port=3306
+db.name=logistica
+db.usuario=YOUR_DB_USER
+db.password=YOUR_DB_PASSWORD
+db.driver=com.mysql.cj.jdbc.Driver
+
+# Configuracion de Factories
+chofer.dao=jdbc
+categoriachofer.dao=jdbc
+chofercamion.dao=jdbc
+camion.dao=jdbc
+usuario.dao=jdbc
+viaje.dao=jdbc
+destino.dao=jdbc
+distancia.dao=jdbc
